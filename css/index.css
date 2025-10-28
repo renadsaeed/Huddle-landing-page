@@ -1,0 +1,133 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans&family=Poppins:wght@400;600&display=swap');
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+}
+.poppins-regular {
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.poppins-semibold {
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+}
+
+html{
+      font-size: 62.5%; /* 1rem = 10px */
+}
+body{
+    background-image: url("../images/bg-desktop.svg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-color: hsl(257, 40%, 49%);
+    min-height: 100vh;
+
+}
+.container{
+   max-width: 1200px;
+    width: 90%;
+ 
+    margin: 0 auto;
+    height: 100vh;
+}
+.wrapper{
+    padding: 1.5rem;
+}
+.header{
+ 
+    width: 100%;
+
+}
+/*image and text section*/
+.mainsection{
+    margin-top: 6rem;
+ 
+    padding: 1rem;
+    display: flex;
+    justify-content: space-between;
+    gap: 3.5rem;
+ 
+    
+}
+
+.image{
+    width: 50%;
+   
+    flex-grow: 1;
+}
+.image img{
+    width: 100%;
+  
+}
+.contant{
+    width: 45%;
+
+    color: white;
+   
+    display: flex;
+    flex-direction: column;
+    
+    
+}
+.title{
+    font-size: 3rem;
+    font-family: sans-serif;
+   line-height: 4rem;
+    margin-top: 5rem;
+    font-family: 'Poppins', sans-serif;
+    font-weight: 600;
+    
+}
+
+.maincontant{
+    font-size: 1.8rem;
+    font-family: 'Open Sans', sans-serif;
+    
+    margin-top: 3rem;
+    line-height: 2.5rem;
+}
+.button{
+    margin-top: 0.5rem;
+    width: 42%;
+  
+    padding: 1rem;
+}
+.button button{
+    color:  hsl(257, 40%, 49%);
+    font-size: 1.5rem;
+    width: 100%;
+    box-shadow: 0px 8px 15px rgba(0, 0, 0, 0.5);
+    border: none;
+    background-color: white;
+    border-radius: 50px;
+    cursor: pointer;
+    padding: 17px;
+}
+.social{
+    display: flex;
+
+   padding: 2rem;
+   justify-content: flex-end;
+}
+.social a{
+    width: 40px;
+    margin-left: 1rem;
+    padding: 10px;
+  border-radius: 50%;
+    border: 1px solid white;
+}
+.social i{
+    font-size: 1.5rem;
+    color: white;
+}
+.button button:hover{
+    background-color:hsl(300, 69%, 71%);
+    transition: 0.3s;
+    color: white;
+}
+

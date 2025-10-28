@@ -1,0 +1,87 @@
+/* lg screen - small laptop 1024 - 1280*/
+@media (max-width:1152px){
+
+.maincontant{
+    font-size: 1.3rem;
+   
+    line-height: 2.5rem;
+}
+}
+
+@media (max-width:991px){
+    html{
+        font-size: 50%;
+        /* 8 /16 = 50% */
+    }
+    .maincontant{
+    font-size: 1rem;
+   
+    line-height: 2rem;
+}
+.button{
+
+    width: 45%;
+  
+   
+}
+.button button{
+
+    padding: 10px;
+}
+
+
+}
+
+@media (max-width:708px){
+  .title{
+    font-size: 2rem;
+   
+   line-height: 3rem;
+   
+    
+}
+.button{
+    margin-top: 0.5rem;
+    width: 50%;
+  
+   
+}
+.button button{
+
+    padding: 8px;
+}
+.mainsection{
+  
+    gap: 2rem;
+ 
+    
+}
+
+}
+@media (max-width:559px){
+   
+    .mainsection{
+        flex-direction: column;
+        align-items: center;
+    }
+    .image, .contant{
+        width: 100%;
+    }
+    .title{
+        font-size: 2.5rem;
+        text-align: center;
+    }
+    .maincontant{
+        font-size: 1.6rem;
+        text-align: center;
+    }
+    .button{
+        width: 60%;
+        align-self: center;
+        
+    }
+    .social{
+        justify-content: center;
+    }
+ 
+}
